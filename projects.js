@@ -30,6 +30,7 @@ const PROJECTS = [
     links: [
       { label: 'Live demo', url: 'https://sfacstudio-viewer.vercel.app/' },
       { label: 'GitHub', url: 'https://github.com/sfacspace/sfacstudio-viewer' },
+      { label: 'News', url: 'https://www.venturesquare.net/1129344/' },
     ],
     title: 'Web-Based Real-Time 3D/4D Gaussian Splatting Editor',
     role: 'R&D Researcher, Computer Vision · SFACSPACE · 2026',
