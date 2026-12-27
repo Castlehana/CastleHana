@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SeongWon Ahn</title>
-<meta name="description" content="SeongWon Ahn — M.S. student at Korea University. Computer vision, graphics, XR, and human–computer interaction.">
+<meta name="description" content="SeongWon Ahn - M.S. student at Korea University. Computer vision, graphics, XR, and human-computer interaction.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://castlehana.github.io/CastleHana/">
 <meta property="og:title" content="SeongWon Ahn">
-<meta property="og:description" content="SeongWon Ahn — M.S. student at Korea University. Computer vision, graphics, XR, and human–computer interaction.">
+<meta property="og:description" content="SeongWon Ahn - M.S. student at Korea University. Computer vision, graphics, XR, and human-computer interaction.">
 <meta property="og:image" content="https://castlehana.github.io/CastleHana/img/profile.png?v=20261023">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://castlehana.github.io/CastleHana/img/profile.png?v=20261023">
@@ -228,7 +228,7 @@
   dialog.gm .hero { aspect-ratio: 16 / 9; position: relative; }
   dialog.gm .hero::after {
     content: ''; position: absolute; inset: 0;
-    background: linear-gradient(to top, rgba(8,26,22,.88) 0%, rgba(8,26,22,.35) 38%, transparent 70%);
+    background: linear-gradient(to top, rgba(8,26,22,.9) 0%, rgba(8,26,22,.62) 38%, transparent 70%);
   }
   dialog.gm .cap {
     position: absolute; left: 0; right: 0; bottom: 0; z-index: 1;
@@ -245,11 +245,11 @@
   dialog.gm .x {
     position: absolute; top: 1em; right: 1em; z-index: 3;
     width: 2.2em; height: 2.2em; border-radius: 50%; border: 0; padding: 0;
-    background: rgba(255,255,255,.14); backdrop-filter: blur(6px);
+    background: rgba(8,26,22,.5); backdrop-filter: blur(6px);
     color: #fff; font-size: 1em; line-height: 1; cursor: pointer;
     transition: background .18s, transform .18s;
   }
-  dialog.gm .x:hover { background: rgba(255,255,255,.3); transform: rotate(90deg); }
+  dialog.gm .x:hover { background: rgba(8,26,22,.8); transform: rotate(90deg); }
 
   dialog.gm .grip { display: none; }
   dialog.gm .in { padding: 1.8em 2.6em 2.6em; }
@@ -302,10 +302,13 @@
 
   /* covers */
   .photo { background-size: cover; background-position: center; }
+  dialog.gm .hero.fit { background: #fff center / contain no-repeat; }
+  dialog.gm .hero.fit::after, dialog.gm .hero.fit .cap { display: none; }
   video.image, .hero video {
     display: block; width: 100%; height: 100%; object-fit: cover; background: #0A0A0A;
   }
   .hero video { position: absolute; inset: 0; }
+  .hero.fit video { object-fit: contain; background: #fff; }
   .hero .spin {
     position: absolute; inset: 0; z-index: 2; display: grid; place-items: center;
     background: rgba(10,26,22,.45); backdrop-filter: blur(2px);
@@ -354,6 +357,11 @@
   .rows .r .v ul li::marker { color: var(--accent); }
   .rows .r .v b { color: var(--heading); }
   .rows .r .v b a { color: inherit; border-bottom: 0; }
+  #pubs .r { cursor: pointer; }
+  #pubs .r .open { color: var(--accent-dk); font-size: .92em; }
+  #pubs .r:hover .t { color: var(--accent-dk); }
+  #pubs .r:hover .open { text-decoration: underline; }
+  #pubs .r:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; border-radius: 4px; }
   @media (max-width: 760px) { .rows .r { grid-template-columns: 1fr; gap: .4em; } }
 
   .pills { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5em; }
@@ -537,13 +545,13 @@
       <h1>SeongWon Ahn</h1>
       <p>
         M.S. student in Computer Science and Engineering at Korea University,
-        working at the intersection of computer vision, graphics, and human–computer
-        interaction — interested in how people see, move, and feel inside the spaces we build.
+        working at the intersection of computer vision, graphics, and human-computer
+        interaction - interested in how people see, move, and feel inside the spaces we build.
       </p>
       <ul class="actions">
         <li><a href="CV.pdf" target="_blank" rel="noopener" class="button">CV</a></li>
         <li><a href="https://github.com/Castlehana" target="_blank" rel="noopener" class="button">GitHub</a></li>
-        <li><a href="mailto:castlehanaa@gmail.com" class="button">Email</a></li>
+        <li><a href="mailto:seongwonahn02@gmail.com" class="button">Email</a></li>
       </ul>
       </div>
       <span class="frame">
@@ -556,16 +564,16 @@
       <header class="major"><h2>Education</h2></header>
       <div class="rows">
         <div class="r">
-          <div class="k">Sep. 2026 –</div>
+          <div class="k">Sep. 2026 -</div>
           <div class="v">
-            <b>Korea University</b> — M.S., Computer Science and Engineering<br>
+            <b>Korea University</b> - M.S., Computer Science and Engineering<br>
             <span style="color:var(--muted)">DXP Lab (HCI · VR/XR) · Advisor: Prof. Gerard Jounghyun Kim</span>
           </div>
         </div>
         <div class="r">
-          <div class="k">Mar. 2021 – Aug. 2026</div>
+          <div class="k">Mar. 2021 - Aug. 2026</div>
           <div class="v">
-            <b>Dongguk University</b> — B.S., AI – Multimedia Software Engineering · GPA 4.4 / 4.5<br>
+            <b>Dongguk University</b> - B.S., AI - Multimedia Software Engineering · GPA 4.4 / 4.5<br>
             <span style="color:var(--muted)">Thesis: Real-Time Immersive Sports Game Based on TCN and Reinforcement Learning · Advisor: Prof. Kyungeun Cho</span>
           </div>
         </div>
@@ -577,9 +585,9 @@
       <header class="major"><h2>Work Experience</h2></header>
       <div class="rows">
         <div class="r">
-          <div class="k">Jan. – Jul. 2026</div>
+          <div class="k">Jan. - Jul. 2026</div>
           <div class="v">
-            <b><a href="https://www.sfacspace.com/" target="_blank" rel="noopener">SFACSPACE Co., Ltd.</a></b> — R&amp;D Researcher, CV Team<br>
+            <b><a href="https://www.sfacspace.com/" target="_blank" rel="noopener">SFACSPACE Co., Ltd.</a></b> - R&amp;D Researcher, CV Team<br>
             <span style="color:var(--muted)">Government-funded R&amp;D in computer vision and 3D reconstruction.</span>
           </div>
         </div>
@@ -592,8 +600,8 @@
     </section>
 
     <section id="publications" style="margin-top:4em">
-      <header class="major"><h2>Publications / Presentations</h2></header>
-      <p class="tba">To be announced.</p>
+      <header class="major"><h2>Publications</h2></header>
+      <div class="rows" id="pubs"></div>
     </section>
 
     <!-- ══ work ══ -->
@@ -640,7 +648,7 @@
 
       <a href="#intro" class="brand">
         <strong>SeongWon Ahn</strong>
-        <span>M.S. Student · Korea University<br>DXP Lab — HCI · VR/XR</span>
+        <span>M.S. Student · Korea University<br>DXP Lab - HCI · VR/XR</span>
       </a>
 
       <nav>
@@ -648,7 +656,7 @@
           <li><a href="#education">Education</a></li>
           <li><a href="#experience">Work Experience</a></li>
           <li><a href="#interest">Interest</a></li>
-          <li><a href="#publications">Publications / Presentations</a></li>
+          <li><a href="#publications">Publications</a></li>
           <li><a href="#work">Projects</a></li>
           <li><a href="#skills">Skills</a></li>
         </ul>
@@ -657,12 +665,12 @@
       <section>
         <header class="major"><h2>Get in touch</h2></header>
         <ul class="contact-list">
-          <li><span class="k">Email</span><a href="mailto:castlehanaa@gmail.com">castlehanaa@gmail.com</a></li>
+          <li><span class="k">Email</span><a href="mailto:seongwonahn02@gmail.com">seongwonahn02@gmail.com</a><br><a href="mailto:seongwonahn02@korea.ac.kr">seongwonahn02@korea.ac.kr</a></li>
           <li><span class="k">GitHub</span><a href="https://github.com/Castlehana" target="_blank" rel="noopener">@Castlehana</a></li>
           <li><span class="k">Location</span>Seoul, Korea</li>
         </ul>
         <ul class="actions">
-          <li><a href="mailto:castlehanaa@gmail.com" class="button small">Email me</a></li>
+          <li><a href="mailto:seongwonahn02@gmail.com" class="button small">Email me</a></li>
         </ul>
       </section>
 
@@ -716,8 +724,8 @@
   // media[] 가 있으면 이미지·영상을 그 순서대로 (각 항목 {img} 또는 {video,poster})
   const resolveMedia = (o) => o.media
     ? o.media.map(m => m.video
-        ? { video: o.dir + m.video, thumb: o.dir + m.poster, src: o.dir + m.poster }
-        : { src: o.dir + m.img })
+        ? { video: o.dir + m.video, thumb: o.dir + m.poster, src: o.dir + m.poster, fit: m.fit }
+        : { src: o.dir + m.img, fit: m.fit })
     : null;
   const still = (o) => {
     const m = resolveMedia(o);
@@ -740,6 +748,19 @@
       <ul class="tags">${p.tags.map(t => `<li>${t}</li>`).join('')}</ul>
     </article>`)));
 
+  // ── render publications ──
+  const pubs = document.getElementById('pubs');
+  PUBLICATIONS.forEach(p => pubs.append(el(`
+    <div class="r" role="button" tabindex="0">
+      <div class="k">${p.venue}</div>
+      <div class="v">
+        <b class="t">${p.fullTitle}</b><br>
+        ${p.authors}<br>
+        ${p.where}<br>
+        <span class="open">View details</span>
+      </div>
+    </div>`)));
+
   // ── render game thumbnails (twice, for a seamless loop) ──
   const track = document.getElementById('gtrack');
   const shot = (g) => el(`
@@ -756,7 +777,7 @@
     gmHero.querySelector('video')?.remove();
     gmHero.classList.remove('loading');
     if (item?.video) {
-      gmHero.className = 'hero';
+      gmHero.className = 'hero' + (item.fit ? ' fit' : '');
       gmHero.style.backgroundImage = '';
       gmHero.classList.add('loading');
       gmHero.insertAdjacentHTML('afterbegin', videoTag(item.video, item.thumb));
@@ -767,7 +788,7 @@
       v.play().catch(() => {});               // autoplay 속성이 안 먹는 경우 강제 재생
       requestAnimationFrame(() => v.play().catch(() => {}));
     } else if (item) {
-      gmHero.className = 'hero photo';
+      gmHero.className = 'hero photo' + (item.fit ? ' fit' : '');
       gmHero.style.backgroundImage = `url('${item.src}')`;
     } else {
       gmHero.className = 'hero ' + art;
@@ -800,7 +821,7 @@
       .join('');
     gm.showModal();
     gmSheet.scrollTop = 0;                 // showModal 이후여야 먹는다 (그 전엔 display:none)
-    requestAnimationFrame(() => { gmSheet.scrollTop = 0; syncFade(); });
+    requestAnimationFrame(() => { gmSheet.scrollTop = 0; gmStrip.scrollLeft = 0; syncFade(); });
   };
 
   const syncFade = () => {
@@ -810,8 +831,7 @@
   gmSheet.addEventListener('scroll', syncFade);
   addEventListener('resize', syncFade);
 
-  const openCard = (i) => {
-    const p = PROJECTS[i];
+  const openCard = (p) => {
     open({ art: p.art, title: p.title, sub: p.role, desc: p.detail, tags: p.tags,
            shots: shots(p),
            video: clip(p), poster: p.poster ? p.dir + p.poster : '',
@@ -819,14 +839,17 @@
            media: resolveMedia(p),
            link: p.link, links: p.links });
   };
-  posts.addEventListener('click', e => {
-    const a = e.target.closest('article'); if (a) openCard([...posts.children].indexOf(a));
-  });
-  posts.addEventListener('keydown', e => {
-    if (e.key !== 'Enter' && e.key !== ' ') return;
-    const a = e.target.closest('article'); if (!a) return;
-    e.preventDefault(); openCard([...posts.children].indexOf(a));
-  });
+  const bindCards = (box, list) => {
+    const pick = (e) => list[[...box.children].findIndex(c => c.contains(e.target))];
+    box.addEventListener('click', e => { const p = pick(e); if (p) openCard(p); });
+    box.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const p = pick(e); if (!p) return;
+      e.preventDefault(); openCard(p);
+    });
+  };
+  bindCards(posts, PROJECTS);
+  bindCards(pubs, PUBLICATIONS);
 
   track.addEventListener('click', e => {
     const b = e.target.closest('.shot'); if (!b) return;
